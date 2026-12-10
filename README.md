@@ -178,6 +178,22 @@ Postman and Open Collection request collections.
 - [GIPHY Analytics Upload API](https://apis.io/collections/giphy/postman-giphy-upload-api/)
 - [GIPHY Analytics Utilities API](https://apis.io/collections/giphy/postman-giphy-utilities-api/)
 
+#### Overlays (11)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Giphy Analytics Api Phrasing Overlay](https://apis.io/overlays/giphy/giphy-analytics-api-phrasing-overlay/)
+- [Giphy Animate Api Phrasing Overlay](https://apis.io/overlays/giphy/giphy-animate-api-phrasing-overlay/)
+- [Giphy Categories Api Phrasing Overlay](https://apis.io/overlays/giphy/giphy-categories-api-phrasing-overlay/)
+- [Giphy Channels Api Phrasing Overlay](https://apis.io/overlays/giphy/giphy-channels-api-phrasing-overlay/)
+- [Giphy Clips Api Phrasing Overlay](https://apis.io/overlays/giphy/giphy-clips-api-phrasing-overlay/)
+- [Giphy Emoji Api Phrasing Overlay](https://apis.io/overlays/giphy/giphy-emoji-api-phrasing-overlay/)
+- [Giphy Gifs Api Phrasing Overlay](https://apis.io/overlays/giphy/giphy-gifs-api-phrasing-overlay/)
+- [Giphy Search Discovery Api Phrasing Overlay](https://apis.io/overlays/giphy/giphy-search-discovery-api-phrasing-overlay/)
+- [Giphy Stickers Api Phrasing Overlay](https://apis.io/overlays/giphy/giphy-stickers-api-phrasing-overlay/)
+- [Giphy Upload Api Phrasing Overlay](https://apis.io/overlays/giphy/giphy-upload-api-phrasing-overlay/)
+- [Giphy Utilities Api Phrasing Overlay](https://apis.io/overlays/giphy/giphy-utilities-api-phrasing-overlay/)
+
 #### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
@@ -218,26 +234,29 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://giphy.com/)
 - [Documentation](https://developers.giphy.com/docs/)
+- [Getting started](https://developers.giphy.com/docs/api/#quick-start-guide)
 - [Support](https://support.giphy.com/hc/en-us)
 - [Blog](https://medium.com/@giphy)
-- [Terms of service](https://developers.giphy.com/terms/)
+- [Compliance](https://giphy.com/explore/compliance)
+- [Terms of service](https://www.giphy.com/terms)
 - [Privacy policy](https://support.giphy.com/hc/en-us/articles/360032872931-GIPHY-Privacy-Policy)
 - [GitHub](https://github.com/Giphy)
+- [Status](https://status.giphy.com/)
 
 ## API Evangelist rating
 
-**Kin Score 55.6** — strong · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 57.2** — strong · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 73.2 |
-| Contract quality | 65.7 |
+| Discoverability | 66.1 |
+| Contract quality | 73.5 |
 | Contract governance | 27.3 |
-| Operational transparency | 13.2 |
+| Operational transparency | 14.3 |
 | Developer ergonomics | 82.1 |
-| Access clarity | 43.4 |
+| Access clarity | 44.7 |
 
-**Agent readiness 21.9** — agent-aware
+**Agent readiness 26.8** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -247,7 +266,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | — |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
-| Error Semantics | — |
+| Error Semantics | verified |
 | OpenAPI Examples | documented (partial credit) |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
@@ -262,6 +281,11 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | partial |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 31.4** — Horizontal (data, software, accessibility, platform)
 
